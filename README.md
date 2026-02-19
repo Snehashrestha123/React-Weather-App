@@ -22,5 +22,5 @@ I built this project to practice working with APIs, React hooks, state managemen
 
 ## Links
 
-- [Live Demo](https://snehashrestha123.github.io/Alarm/)
+- [Live Demo](https://snehashrestha123.github.io/React-Weather-App/)
 - [Source Code](https://github.com/Snehashrestha123/React-Weather-App)
