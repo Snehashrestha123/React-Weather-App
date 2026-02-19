@@ -2,12 +2,12 @@
 
 A simple and interactive weather application built with React that shows real-time weather information for any searched city.
 
-![Screenshot](./screenshot.png)
+![Screenshot](./Screenshot.png)
 
 ## About
 
 This is a Weather application built using React.
-Users can search for a city to view current weather details such as temperature, humidity, wind speed, and weather conditions.
+Users can search for a city to view current weather details such as temperature, humidity, and wind speed.
 The app fetches live data from a weather API and updates the interface instantly without refreshing the page.
 
 I built this project to practice working with APIs, React hooks, state management, and dynamic UI updates.
@@ -23,4 +23,4 @@ I built this project to practice working with APIs, React hooks, state managemen
 ## Links
 
 - [Live Demo](https://snehashrestha123.github.io/Alarm/)
-- [Source Code](https://github.com/Snehashrestha123/Alarm)
+- [Source Code](https://github.com/Snehashrestha123/React-Weather-App)
